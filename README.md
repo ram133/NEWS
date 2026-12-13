@@ -98,3 +98,9 @@ Built and maintained with **Grok** (xAI) as primary collaborator.
 This is an independent project — not affiliated with xAI.
 
 **Star this repo** if you want to follow the free AI newsletter from the beginning.
+
+## Tools & $9 Digital Pack
+Free open web utilities and optional $9 digital pack for `NEWS`.
+---
+**Clifford Ray Hackett** | PayPal (`https://www.paypal.com/paypalme/YOUR_HANDLE/9`) & Signal MobileCoin (`Iknowme.08`) | `671-IKNOWME` (`671-456-6963`)
+Storefront: https://ram133.github.io/digital_factory/ | Directory: https://ram133.github.io/getpay/
