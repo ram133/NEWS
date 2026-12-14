@@ -6,12 +6,13 @@ High-signal AI updates. Forever free. No spam. No paywall. 100% free infrastruct
 [![Live Site](https://img.shields.io/badge/Live_Site-ram133.github.io%2FNEWS-22d3ee)](https://ram133.github.io/NEWS/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Watch](https://img.shields.io/badge/Watch-for_free_daily_issues-blue)](https://github.com/ram133/NEWS/subscription)
+[![Sponsors](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa)](https://github.com/sponsors/ram133)
 
 > Curated AI news that actually matters — powered by pure GitHub + free Actions.
 
 **Live site:** https://ram133.github.io/NEWS/  
 **Repo:** https://github.com/ram133/NEWS  
-**Free hub:** [start-here](https://github.com/ram133/start-here) · [Digital Factory](https://github.com/ram133/digital_factory)
+**Free hub:** [start-here](https://github.com/ram133/start-here) · [Digital Factory](https://github.com/ram133/digital_factory) · [Growth Playbook](https://github.com/ram133/digital_factory/blob/main/GROWTH_PLAYBOOK.md)
 
 **Star this repo** and **Watch** it for free daily issues. That is the entire growth engine.
 
@@ -79,6 +80,7 @@ Only your email address is stored if you choose email. You can unsubscribe anyti
 - **Personal AI systems:** [flex-ai](https://github.com/ram133/flex-ai) · [GROK](https://github.com/ram133/GROK)
 - **Full free catalog:** [Digital Factory](https://github.com/ram133/digital_factory)
 - **Growth playbook:** [GROWTH_PLAYBOOK.md](https://github.com/ram133/digital_factory/blob/main/GROWTH_PLAYBOOK.md)
+- **Support free work:** [GitHub Sponsors](https://github.com/sponsors/ram133)
 
 ---
 
