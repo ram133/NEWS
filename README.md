@@ -1,16 +1,19 @@
 # NEWS
 
 **Free AI News Newsletter**  
-High-signal AI updates. Forever free. No spam. No paywall.
+High-signal AI updates. Forever free. No spam. No paywall. 100% free infrastructure.
 
 [![Live Site](https://img.shields.io/badge/Live_Site-ram133.github.io%2FNEWS-22d3ee)](https://ram133.github.io/NEWS/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Watch](https://img.shields.io/badge/Watch-for_free_daily_issues-blue)](https://github.com/ram133/NEWS/subscription)
 
-> Curated AI news that actually matters — powered by pure GitHub + JSON.
+> Curated AI news that actually matters — powered by pure GitHub + free Actions.
 
 **Live site:** https://ram133.github.io/NEWS/  
 **Repo:** https://github.com/ram133/NEWS  
-**Free resources hub:** [start-here](https://github.com/ram133/start-here)
+**Free hub:** [start-here](https://github.com/ram133/start-here) · [Digital Factory](https://github.com/ram133/digital_factory)
+
+**Star this repo** and **Watch** it for free daily issues. That is the entire growth engine.
 
 ---
 
@@ -30,11 +33,11 @@ A clean, no-nonsense AI news newsletter.
 - Short, high-signal updates (no fluff)
 - Focused on real developments that matter
 - Completely free to read forever
-- Funded only by relevant product advertisements inside each issue
+- Runs entirely on free GitHub infrastructure
 
-No paywalls. No premium tiers. No spam.
+No paywalls. No premium tiers. No spam. No paid APIs.
 
-This is the same system I use to stay current while building AI agents and automation for clients.
+This is the same system used to stay current while building AI agents and automation.
 
 ---
 
@@ -56,16 +59,26 @@ You can also trigger it manually from the **Actions** tab → **Daily AI News Pu
 
 This project uses **only GitHub**. No external form services, no third-party databases.
 
-### How to subscribe (easiest)
+### Easiest way (recommended)
 
 **One click:** [Watch this repository](https://github.com/ram133/NEWS/subscription)  
 You will receive a GitHub notification every time a new issue is published.
 
-### Email option
+### Other options
 
-Use the form on the [live site](https://ram133.github.io/NEWS/#subscribe) or open a Subscribe issue.
+- Use the form on the [live site](https://ram133.github.io/NEWS/#subscribe)
+- Or open a Subscribe issue
 
-Only your email address is stored. You can unsubscribe anytime.
+Only your email address is stored if you choose email. You can unsubscribe anytime.
+
+---
+
+## Free growth & monetization links
+
+- **Affiliate / referral bot:** [Affiliates27bot](https://t.me/Affiliates27bot) — get your free referral link
+- **Personal AI systems:** [flex-ai](https://github.com/ram133/flex-ai) · [GROK](https://github.com/ram133/GROK)
+- **Full free catalog:** [Digital Factory](https://github.com/ram133/digital_factory)
+- **Growth playbook:** [GROWTH_PLAYBOOK.md](https://github.com/ram133/digital_factory/blob/main/GROWTH_PLAYBOOK.md)
 
 ---
 
@@ -74,6 +87,8 @@ Only your email address is stored. You can unsubscribe anytime.
 When you’re ready for live 1-on-1 help with agents, automation, prompt systems, or shipping digital products:
 
 → **[services](https://github.com/ram133/services)** — $1 per minute. Pay only for the time we spend.
+
+Or support the free work via [GitHub Sponsors](https://github.com/sponsors/ram133).
 
 ---
 
@@ -93,14 +108,10 @@ All payments go directly to Ray.
 
 ## Credits
 
-Built and maintained with **Grok** (xAI) as primary collaborator.
+Built and maintained with **Grok** (xAI) as primary collaborator.  
+Independent project — not affiliated with xAI.
 
-This is an independent project — not affiliated with xAI.
+**Star this repo** if you want more free, high-signal AI news.  
+**Watch it** to get every new issue for free.
 
-**Star this repo** if you want to follow the free AI newsletter from the beginning.
-
-## Tools & $9 Digital Pack
-Free open web utilities and optional $9 digital pack for `NEWS`.
----
-**Clifford Ray Hackett** | PayPal (`https://www.paypal.com/paypalme/YOUR_HANDLE/9`) & Signal MobileCoin (`Iknowme.08`) | `671-IKNOWME` (`671-456-6963`)
-Storefront: https://ram133.github.io/digital_factory/ | Directory: https://ram133.github.io/getpay/
+Free infrastructure only · Guam (ChST)
