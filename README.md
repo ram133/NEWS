@@ -14,7 +14,7 @@ High-signal AI updates. Forever free. No spam. No paywall. 100% free infrastruct
 **Repo:** https://github.com/ram133/NEWS  
 **Free hub:** [start-here](https://github.com/ram133/start-here) · [Digital Factory](https://github.com/ram133/digital_factory) · [Growth Playbook](https://github.com/ram133/digital_factory/blob/main/GROWTH_PLAYBOOK.md)
 
-**Star this repo** and **Watch** it for free daily issues. That is the entire growth engine.
+**⭐ Star this repo** and **Watch** it for free daily issues. That is the entire growth engine.
 
 ---
 
@@ -49,6 +49,7 @@ A free GitHub Action runs every day at **6:00 AM ChST (Guam time)**:
 - Pulls high-signal public stories (Hacker News AI filter + free sources)
 - Generates a new markdown issue in `/issues/`
 - Commits and publishes it automatically
+- Creates a GitHub Issue so Watchers get email notifications
 
 No paid services. No external APIs that can disappear or start charging.
 
@@ -76,7 +77,7 @@ Only your email address is stored if you choose email. You can unsubscribe anyti
 
 ## Free growth & monetization links
 
-- **Affiliate / referral bot:** [Affiliates27bot](https://t.me/Affiliates27bot) — get your free referral link
+- **Affiliate / referral bot (highest priority):** [Affiliates27bot](https://t.me/Affiliates27bot) — get your free referral link and earn points
 - **Personal AI systems:** [flex-ai](https://github.com/ram133/flex-ai) · [GROK](https://github.com/ram133/GROK)
 - **Full free catalog:** [Digital Factory](https://github.com/ram133/digital_factory)
 - **Growth playbook:** [GROWTH_PLAYBOOK.md](https://github.com/ram133/digital_factory/blob/main/GROWTH_PLAYBOOK.md)
@@ -99,7 +100,7 @@ Or support the free work via [GitHub Sponsors](https://github.com/sponsors/ram13
 | Method | Details |
 |--------|---------|
 | **Phone / Signal** | +1 (671) 685-9138 · +1 (671) 456-6963 |
-| **Email** | 3659745@gmail.com · crh2123@icloud.com |
+| **Email** | crh2509@icloud.com · crh2123@icloud.com |
 | **Website** | [ray.services](https://ray.services) |
 | **PayPal** | crh2123@icloud.com |
 | **Live sessions** | $1/min AI automation & prompt engineering |
@@ -113,7 +114,7 @@ All payments go directly to Ray.
 Built and maintained with **Grok** (xAI) as primary collaborator.  
 Independent project — not affiliated with xAI.
 
-**Star this repo** if you want more free, high-signal AI news.  
+**⭐ Star this repo** if you want more free, high-signal AI news.  
 **Watch it** to get every new issue for free.
 
 Free infrastructure only · Guam (ChST)
