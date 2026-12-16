@@ -1,0 +1,36 @@
+name: Content / Issue Idea
+description: Suggest a topic or improvement for the daily free AI news
+title: "[Idea] "
+labels: ["content", "idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Suggest a high-signal AI / tech topic, improvement, or free tool mention for future NEWS issues.
+        Keep it free-only friendly.
+  - type: input
+    id: topic
+    attributes:
+      label: Topic or Idea
+      placeholder: e.g. New free open-source agent framework
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters
+      placeholder: Brief reason this would help readers
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options:
+        - News story
+        - Tool / resource
+        - Improvement to the newsletter
+        - Cross-promotion idea
+        - Other
+    validations:
+      required: true
