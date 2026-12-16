@@ -46,7 +46,7 @@ jobs:
 
       - name: Post daily summary as GitHub Issue (triggers email for watchers)
         if: steps.commit.outputs.published == 'true'
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             const fs = require('fs');
