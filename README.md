@@ -99,7 +99,7 @@ Or support the free work via [GitHub Sponsors](https://github.com/sponsors/ram13
 
 | Method | Details |
 |--------|---------|
-| **Phone / Signal** | +1 (671) 685-9138 · +1 (671) 456-6963 |
+| **Phone / Signal** | +1 (671) 456-6963 |
 | **Email** | crh2509@icloud.com · crh2509@icloud.com |
 | **Website** | [ray.services](https://ray.services) |
 | **PayPal** | crh2509@icloud.com |
