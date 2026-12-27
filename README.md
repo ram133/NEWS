@@ -3,6 +3,8 @@
 **Free AI News Newsletter**  
 High-signal AI updates. Forever free. No spam. No paywall. 100% free infrastructure.
 
+> **Part of the free Digital Factory Growth OS** → [growth-os](https://github.com/ram133/growth-os)
+
 [![Live Site](https://img.shields.io/badge/Live_Site-ram133.github.io%2FNEWS-22d3ee)](https://ram133.github.io/NEWS/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Watch](https://img.shields.io/badge/Watch-for_free_daily_issues-blue)](https://github.com/ram133/NEWS/subscription)
@@ -12,7 +14,7 @@ High-signal AI updates. Forever free. No spam. No paywall. 100% free infrastruct
 
 **Live site:** https://ram133.github.io/NEWS/  
 **Repo:** https://github.com/ram133/NEWS  
-**Free hub:** [start-here](https://github.com/ram133/start-here) · [Digital Factory](https://github.com/ram133/digital_factory) · [Growth Playbook](https://github.com/ram133/digital_factory/blob/main/GROWTH_PLAYBOOK.md)
+**Free hub:** [growth-os](https://github.com/ram133/growth-os) · [start-here](https://github.com/ram133/start-here) · [Digital Factory](https://github.com/ram133/digital_factory)
 
 **⭐ Star this repo** and **Watch** it for free daily issues. That is the entire growth engine.
 
@@ -77,10 +79,10 @@ Only your email address is stored if you choose email. You can unsubscribe anyti
 
 ## Free growth & monetization links
 
+- **Growth OS hub:** [growth-os](https://github.com/ram133/growth-os)
 - **Affiliate / referral bot (highest priority):** [Affiliates27bot](https://t.me/Affiliates27bot) — get your free referral link and earn points
 - **Personal AI systems:** [flex-ai](https://github.com/ram133/flex-ai) · [GROK](https://github.com/ram133/GROK)
 - **Full free catalog:** [Digital Factory](https://github.com/ram133/digital_factory)
-- **Growth playbook:** [GROWTH_PLAYBOOK.md](https://github.com/ram133/digital_factory/blob/main/GROWTH_PLAYBOOK.md)
 - **Support free work:** [GitHub Sponsors](https://github.com/sponsors/ram133)
 
 ---
